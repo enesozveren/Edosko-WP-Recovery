@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">रिकवरी जारी है</string>
-    <string name="recovery_background_hint">आप ऐप छोटा कर सकते हैं; प्रगति नोटिफ़िकेशन में दिखती है। ऐप को force-stop न करें — डाउनलोड रुक जाएगा। बाहर निकलने पर बाद में फिर से शुरू कर सकते हैं।</string>
+    <string name="recovery_background_hint">सबसे स्थिर डाउनलोड के लिए इस स्क्रीन पर रहें। ऐप छोटा कर सकते हैं — प्रगति नोटिफ़िकेशन में दिखती है। force-stop न करें। होम पर जाना संभव है, पर यहीं रुकना बेहतर है।</string>
     <string name="recovery_minimize">छोटा करें</string>
     <string name="recovery_stop">रोकें</string>
     <string name="recovery_stop_confirm">डाउनलोड रोकें? डाउनलोड की गई फ़ाइलें रहेंगी; बाद में जारी रख सकते हैं।</string>

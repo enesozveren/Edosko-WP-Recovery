@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">الاستعادة جارية</string>
-    <string name="recovery_background_hint">يمكنك تصغير التطبيق؛ يظهر التقدم في الإشعار. لا تُوقِف التطبيق بالقوة — سيتوقف التنزيل. إذا خرجت، يمكنك الاستئناف لاحقًا.</string>
+    <string name="recovery_background_hint">لتنزيل أكثر استقرارًا، ابقَ على هذه الشاشة. يمكنك تصغير التطبيق — يظهر التقدم في الإشعار. لا تُوقِف التطبيق بالقوة. العودة للرئيسية ممكنة، لكن البقاء هنا موصى به.</string>
     <string name="recovery_minimize">تصغير</string>
     <string name="recovery_stop">إيقاف</string>
     <string name="recovery_stop_confirm">هل تريد إيقاف التنزيل؟ تبقى الملفات المنزّلة؛ ويمكنك المتابعة لاحقًا.</string>

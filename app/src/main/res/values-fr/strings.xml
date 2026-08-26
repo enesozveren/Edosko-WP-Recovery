@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Récupération en cours</string>
-    <string name="recovery_background_hint">Vous pouvez réduire l\'application ; la progression apparaît dans la notification. N\'arrêtez pas l\'application de force — le téléchargement s\'interrompra. Si vous quittez, vous pourrez reprendre plus tard.</string>
+    <string name="recovery_background_hint">Pour un téléchargement plus stable, restez sur cet écran. Vous pouvez réduire l\'application — la progression apparaît dans la notification. N\'arrêtez pas l\'application de force. Retour à l\'accueil possible, mais attendre ici est recommandé.</string>
     <string name="recovery_minimize">Réduire</string>
     <string name="recovery_stop">Arrêter</string>
     <string name="recovery_stop_confirm">Arrêter le téléchargement ? Les fichiers téléchargés sont conservés ; vous pourrez continuer plus tard.</string>

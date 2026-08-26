@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Recovery in progress</string>
-    <string name="recovery_background_hint">You can minimize the app; progress appears in the notification. Do not force-stop the app — the download will stop. If you leave, you can resume later.</string>
+    <string name="recovery_background_hint">For the most stable download, stay on this screen. You can minimize the app — progress appears in the notification. Do not force-stop the app. Going to Home is supported, but waiting here is recommended.</string>
     <string name="recovery_minimize">Minimize</string>
     <string name="recovery_stop">Stop</string>
     <string name="recovery_stop_confirm">Stop the download? Downloaded files are kept; you can continue later.</string>

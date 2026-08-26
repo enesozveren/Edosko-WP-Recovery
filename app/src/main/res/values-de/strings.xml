@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Wiederherstellung läuft</string>
-    <string name="recovery_background_hint">Sie können die App minimieren; der Fortschritt erscheint in der Benachrichtigung. Beenden Sie die App nicht zwangsweise — sonst stoppt der Download. Wenn Sie die App verlassen, können Sie später fortfahren.</string>
+    <string name="recovery_background_hint">Für den stabilsten Download bleiben Sie auf diesem Bildschirm. Sie können die App minimieren — der Fortschritt erscheint in der Benachrichtigung. Nicht zwangsweise beenden. Zur Startseite geht es, aber Warten hier wird empfohlen.</string>
     <string name="recovery_minimize">Minimieren</string>
     <string name="recovery_stop">Stoppen</string>
     <string name="recovery_stop_confirm">Download stoppen? Heruntergeladene Dateien bleiben erhalten; Sie können später fortfahren.</string>

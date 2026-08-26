@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Recuperación en curso</string>
-    <string name="recovery_background_hint">Puedes minimizar la app; el progreso aparece en la notificación. No fuerces el cierre de la app — la descarga se detendrá. Si sales, puedes reanudar más tarde.</string>
+    <string name="recovery_background_hint">Para una descarga más estable, permanece en esta pantalla. Puedes minimizar la app; el progreso aparece en la notificación. No fuerces el cierre. Ir al inicio es posible, pero se recomienda esperar aquí.</string>
     <string name="recovery_minimize">Minimizar</string>
     <string name="recovery_stop">Detener</string>
     <string name="recovery_stop_confirm">¿Detener la descarga? Los archivos descargados se conservan; puedes continuar más tarde.</string>

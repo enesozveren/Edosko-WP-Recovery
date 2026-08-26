@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Kurtarma devam ediyor</string>
-    <string name="recovery_background_hint">Alta alabilirsin; bildirimde ilerleme gösterilir. Uygulamayı zorla kapatma — indirme durur. Yarıda bırakırsan kaldığı yerden devam eder.</string>
+    <string name="recovery_background_hint">En kararlı indirme için bu ekranda kalmanı öneririz. Uygulamayı alta alabilirsin; ilerleme bildirimde görünür. Zorla kapatma — indirme durur. Ana panele dönebilirsin, ancak burada beklemek daha güvenilir.</string>
     <string name="recovery_minimize">Alta al</string>
     <string name="recovery_stop">Durdur</string>
     <string name="recovery_stop_confirm">İndirme durdurulsun mu? İndirilen dosyalar saklanır; sonra devam edebilirsin.</string>

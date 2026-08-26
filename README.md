@@ -54,7 +54,7 @@ Output: `Edosko-WP.apk` (release signed if `keystore.properties` exists; see `ke
 3. **Google sign-in** — WebView (desktop mode + manual token fallback)
 4. **Backup select** — choose Drive backup (if multiple)
 5. **Prepare** — key import / root key / SAF / permissions
-6. **Recovery** — download, decrypt, export (notification progress)
+6. **Recovery** — download, decrypt, export (notification progress). **Stay on this screen for best stability**; minimizing is OK, force-stop is not.
 7. **Results** — share zip / open HTML
 
 ## Languages
@@ -93,6 +93,8 @@ app/src/main/java/com/edosko/wp/
 ```
 
 ## Version
+
+**2.6.1** — Recovery screen stability tip (stay on screen during download).
 
 **2.6.0** — 10 languages, crypt15, WorkManager background recovery, backup folder import, Drive backup picker, progress persistence fixes.
 

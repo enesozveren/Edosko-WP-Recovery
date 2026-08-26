@@ -23,7 +23,7 @@ class WaBackupClient(
 ) {
     companion object {
         private const val BASE = "https://backup.googleapis.com/v1"
-        private const val USER_AGENT = "EdoskoWP/2.6.0"
+        private const val USER_AGENT = "EdoskoWP/2.6.1"
     }
 
     fun listBackups(): List<BackupInfo> {

@@ -130,7 +130,7 @@
 
     <!-- Recovery -->
     <string name="recovery_title">Pemulihan sedang berjalan</string>
-    <string name="recovery_background_hint">Anda dapat meminimalkan aplikasi; progres muncul di notifikasi. Jangan paksa berhenti aplikasi — unduhan akan terhenti. Jika keluar, Anda dapat melanjutkan nanti.</string>
+    <string name="recovery_background_hint">Untuk unduhan paling stabil, tetap di layar ini. Anda dapat meminimalkan aplikasi — progres muncul di notifikasi. Jangan paksa berhenti. Kembali ke beranda memungkinkan, tetapi menunggu di sini disarankan.</string>
     <string name="recovery_minimize">Minimalkan</string>
     <string name="recovery_stop">Berhenti</string>
     <string name="recovery_stop_confirm">Hentikan unduhan? File yang sudah diunduh tetap disimpan; Anda dapat melanjutkan nanti.</string>
