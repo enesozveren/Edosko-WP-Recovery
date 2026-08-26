@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">भाषा</string>
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">होम</string>
+    <string name="home_subtitle">WhatsApp Drive बैकअप रिकवरी</string>
+    <string name="home_status_title">स्थिति</string>
+    <string name="home_status_email">खाता: %1$s</string>
+    <string name="home_status_session">Google सत्र: %1$s</string>
+    <string name="home_status_key">Key: %1$s</string>
+    <string name="home_status_root">Root: %1$s</string>
+    <string name="home_status_storage">खाली जगह: %1$d GB%2$s</string>
+    <string name="home_yes">हाँ</string>
+    <string name="home_no">नहीं</string>
+    <string name="home_progress_title">डाउनलोड</string>
+    <string name="home_progress_partial">रुका हुआ: %1$d / %2$d फ़ाइलें (%3$s / %4$s GB)</string>
+    <string name="home_progress_running">रिकवरी जारी है — %1$d%%</string>
+    <string name="home_last_result_title">रिकवर किया गया</string>
+    <string name="home_last_result_summary">%1$s — %2$d फ़ाइलें, %3$s GB — Key: %4$s</string>
+    <string name="home_last_result_hint">डाउनलोड चलते समय आप पिछली रिकवरी देख सकते हैं; बैकग्राउंड डाउनलोड जारी रहेगा।</string>
+    <string name="home_view_results">रिकवर किया डेटा खोलें</string>
+    <string name="home_continue">जारी रखें</string>
+    <string name="home_open_recovery">रिकवरी पर वापस जाएँ</string>
+    <string name="home_new_recovery">नई रिकवरी</string>
+    <string name="home_new_recovery_confirm">आंशिक डाउनलोड प्रगति हटाएँ? डाउनलोड की गई फ़ाइलें डिवाइस पर रहेंगी, लेकिन प्रगति रीसेट हो जाएगी।</string>
+    <string name="home_prepare">Key / तैयारी</string>
+    <string name="home_settings">सेटिंग्स</string>
+    <string name="home_settings_logout">Google से साइन आउट</string>
+    <string name="home_settings_logout_confirm">सहेजा गया सत्र हटाएँ?</string>
+    <string name="home_settings_reset">रिकवरी डेटा रीसेट करें</string>
+    <string name="home_settings_reset_confirm">आंशिक और सहेजे गए परिणाम डेटा साफ़ करें? डाउनलोड की गई फ़ाइलें नहीं हटाई जाएँगी।</string>
+    <string name="home_settings_about">ऐप के बारे में</string>
+    <string name="home_about_body">Edosko WP आपका WhatsApp Google Drive बैकअप डाउनलोड करता है, आपकी key से डिक्रिप्ट करता है और परिणाम एक्सपोर्ट करता है। सारा डेटा केवल आपके डिवाइस पर प्रोसेस होता है।</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">डाउनलोड की गई फ़ाइलें</string>
+    <string name="backup_path_copy">पथ कॉपी करें (ADB सहित)</string>
+    <string name="backup_path_copied">फ़ोल्डर पथ क्लिपबोर्ड पर कॉपी हो गया</string>
+    <string name="backup_folder_stats">डिवाइस पर: %1$d फ़ाइलें, %2$s GB</string>
+    <string name="backup_folder_stats_compare">डिवाइस पर: %1$d फ़ाइलें, %2$s GB — Drive: %3$d / %4$d फ़ाइलें</string>
+    <string name="backup_recent_title">हाल ही में डाउनलोड:</string>
+    <string name="backup_recent_empty">अभी कोई नई फ़ाइल नहीं</string>
+    <string name="backup_folder_pending">फ़ोल्डर तैयार हो रहा है…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">संदेश डिक्रिप्ट करें</string>
+    <string name="decrypt_only_hint">डाउनलोड पूरा हो गया। अपने पुराने फ़ोन की key से संदेश डिक्रिप्ट करें और HTML एक्सपोर्ट करें — दोबारा डाउनलोड की ज़रूरत नहीं।</string>
+    <string name="decrypt_only_start">Key से संदेश डिक्रिप्ट करें</string>
+    <string name="decrypt_only_need_key">पहले key फ़ाइल चुनें या root से प्राप्त करें</string>
+    <string name="decrypt_only_running">संदेश डिक्रिप्ट हो रहे हैं…</string>
+    <string name="home_decrypt_only">Key से संदेश डिक्रिप्ट करें</string>
+    <string name="results_decrypt_only">Key से संदेश डिक्रिप्ट करें</string>
+    <string name="recovery_retry">फिर से कोशिश करें</string>
+    <string name="recovery_error_title">कोई त्रुटि हुई</string>
+    <string name="share_zip_warning">इस पैकेज में WhatsApp बैकअप डेटा और संदेश सामग्री हो सकती है। केवल उन लोगों या ऐप्स के साथ साझा करें जिन पर आप भरोसा करते हैं। Key फ़ाइल पैकेज में शामिल नहीं है।</string>
+
+    <string name="backup_select_title">Drive बैकअप चुनें</string>
+    <string name="backup_select_hint">अगर कई बैकअप हैं, तो सही फ़ोन नंबर चुनें।</string>
+    <string name="import_backup_button">बैकअप फ़ोल्डर इмпोर्ट करें</string>
+    <string name="import_backup_hint">डाउनलोड किया हुआ बैकअप फ़ोल्डर चुनें (Databases + Media) — दोबारा डाउनलोड की ज़रूरत नहीं।</string>
+    <string name="import_backup_done">इмпोर्ट किया: %1$d फ़ाइलें</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">WhatsApp बैकअप रिकवरी</string>
+    <string name="welcome_body">अपना Google Drive बैकअप डाउनलोड करें, संदेश डेटाबेस डिक्रिप्ट करें और HTML में देखें — सब कुछ एक ही ऐप में।</string>
+    <string name="welcome_step1">अपने Google खाते से साइन इन करें</string>
+    <string name="welcome_step2">Drive बैकअप अपने फ़ोन पर डाउनलोड करें</string>
+    <string name="welcome_step3">अगर key है, तो संदेश डिक्रिप्ट करें और एक्सपोर्ट करें</string>
+    <string name="storage_warning">कम से कम 10 GB खाली जगह चाहिए। उपलब्ध: %1$s GB</string>
+    <string name="storage_ok">पर्याप्त खाली जगह: %1$s GB</string>
+    <string name="wifi_required">डाउनलोड केवल Wi‑Fi पर काम करता है</string>
+    <string name="btn_start">शुरू करें</string>
+
+    <!-- Account -->
+    <string name="account_title">Google खाता</string>
+    <string name="account_hint">WhatsApp बैकअप से जुड़ा Google खाता चुनें</string>
+    <string name="device_info_title">डिवाइस जानकारी</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">जारी रखें</string>
+    <string name="no_google_account">इस डिवाइस पर कोई Google खाता नहीं है। सेटिंग्स में एक जोड़ें।</string>
+    <string name="account_pick_label">चुना गया खाता</string>
+    <string name="account_pick_button">Google खाता चुनें</string>
+    <string name="account_pick_from_list">सहेजे गए खातों में से चुनें (%1$d)</string>
+    <string name="account_not_selected">अभी कोई खाता नहीं चुना गया</string>
+    <string name="account_selected">चुना गया खाता: %1$s</string>
+    <string name="account_manual_label">ईमेल (मैन्युअल)</string>
+    <string name="account_manual_hint">WhatsApp बैकअप से जुड़ा Gmail पता दर्ज करें।</string>
+    <string name="account_show_manual">ईमेल मैन्युअल दर्ज करें</string>
+    <string name="account_invalid">मान्य Google ईमेल चुनें या दर्ज करें।</string>
+    <string name="account_help_pick_one">कई खाते मिले — एक चुनें।</string>
+    <string name="account_picker_failed">खाता चयनकर्ता नहीं खुल सका: %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">Google साइन-इन</string>
+    <string name="auth_hint">आपका पासवर्ड Google के पेज पर दर्ज होता है। Edosko WP आपका पासवर्ड सहेजता नहीं है।</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">साइन-इन हो गया</string>
+    <string name="auth_failed">साइन-इन विफल: %1$s</string>
+    <string name="auth_manual_token">मैन्युअल oauth_token (उन्नत)</string>
+    <string name="auth_manual_hint">EmbeddedSetup कुकी मान पेस्ट करें</string>
+    <string name="auth_desktop_mode">डेस्कटॉप दृश्य आज़माएँ</string>
+    <string name="auth_desktop_toggled">ब्राउज़र मोड बदल गया</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">रिकवरी तैयार करें</string>
+    <string name="prep_hint">मुख्य बैकअप Google Drive से डाउनलोड होता है। फ़ोन पर Databases फ़ोल्डर अपने आप स्कैन होता है; key उपलब्ध हो तो संदेश डिक्रिप्ट हो जाते हैं।</string>
+    <string name="start_recovery">रिकवरी शुरू करें</string>
+    <string name="key_status_none">Key: अभी नहीं (root या फ़ाइल चुनें)</string>
+    <string name="key_status_ready">Key: तैयार</string>
+    <string name="key_status_imported">Key: फ़ाइल से लोड और सत्यापित</string>
+    <string name="key_status_root">Key: root से प्राप्त और सत्यापित</string>
+    <string name="key_invalid">अमान्य key: %1$s</string>
+    <string name="resume_hint">आंशिक डाउनलोड: %1$d / %2$d फ़ाइलें — फिर से शुरू होगा</string>
+    <string name="privacy_note">डेटा केवल आपके डिवाइस पर प्रोसेस होता है; टोकन एन्क्रिप्टेड सहेजा जाता है।</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">रिकवरी जारी है</string>
+    <string name="recovery_background_hint">आप ऐप छोटा कर सकते हैं; प्रगति नोटिफ़िकेशन में दिखती है। ऐप को force-stop न करें — डाउनलोड रुक जाएगा। बाहर निकलने पर बाद में फिर से शुरू कर सकते हैं।</string>
+    <string name="recovery_minimize">छोटा करें</string>
+    <string name="recovery_stop">रोकें</string>
+    <string name="recovery_stop_confirm">डाउनलोड रोकें? डाउनलोड की गई फ़ाइलें रहेंगी; बाद में जारी रख सकते हैं।</string>
+    <string name="recovery_stopped">रिकवरी रोक दी गई। तैयारी स्क्रीन से जारी रख सकते हैं।</string>
+    <string name="recovery_back_hint">रिकवरी बैकग्राउंड में जारी है</string>
+    <string name="recovery_resume_view">डाउनलोड बैकग्राउंड में जारी है — प्रगति नीचे अपडेट होती है</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">बैकअप सूची</string>
+    <string name="step_download">Drive से डाउनलोड</string>
+    <string name="step_local_db">स्थानीय Databases</string>
+    <string name="step_root_key">Key फ़ाइल</string>
+    <string name="step_decrypt">crypt14 डिक्रिप्ट</string>
+    <string name="step_merge">क्रमिक मर्ज</string>
+    <string name="step_export">एक्सपोर्ट बनाएँ</string>
+    <string name="status_pending">प्रतीक्षा</string>
+    <string name="status_running">चल रहा है…</string>
+    <string name="status_done">पूरा</string>
+    <string name="status_skipped">छोड़ा गया</string>
+    <string name="status_failed">त्रुटि</string>
+    <string name="import_key">Key फ़ाइल चुनें</string>
+    <string name="pick_folder">फ़ोल्डर मैन्युअल चुनें</string>
+    <string name="folder_scanning">Databases फ़ोल्डर खोजा जा रहा है…</string>
+    <string name="folder_auto_found">अपने आप मिला: %1$d फ़ाइलें (%2$s)</string>
+    <string name="folder_not_found">फ़ोन पर Databases नहीं मिला — कोई बात नहीं, Drive बैकअप डाउनलोड होगा</string>
+    <string name="folder_manual_selected">मैन्युअल चुना: %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">पूरा</string>
+    <string name="results_share">पैकेज साझा करें</string>
+    <string name="results_open_html">HTML खोलें</string>
+    <string name="key_missing_note">Key उपलब्ध न होने से डिक्रिप्शन छोड़ दिया गया। Key मिलने पर फिर से कोशिश करें।</string>
+    <string name="results_download_still_running">ध्यान दें: एक और रिकवरी डाउनलोड बैकग्राउंड में चल रहा है।</string>
+    <string name="results_summary_email">ईमेल: %1$s</string>
+    <string name="results_summary_downloaded">डाउनलोड: %1$d फ़ाइलें</string>
+    <string name="results_summary_size">आकार: %1$s GB</string>
+    <string name="results_summary_key">Key: %1$s</string>
+    <string name="results_summary_db">DB: %1$s</string>
+    <string name="results_summary_package">पैकेज: %1$s</string>
+    <string name="results_warnings_title">चेतावनियाँ:</string>
+    <string name="results_last_error">अंतिम त्रुटि: %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">Databases खोजा जा रहा है…</string>
+    <string name="folder_selected">चुना गया फ़ोल्डर: %1$s</string>
+    <string name="file_count">मिली फ़ाइलें: %1$d</string>
+    <string name="zip_and_share">Zip बनाएँ और साझा करें</string>
+    <string name="try_root_key">Root से key प्राप्त करें</string>
+    <string name="root_status_checking">Root जाँच हो रही है…</string>
+    <string name="root_status_available">Root: उपलब्ध — key /data/data/com.whatsapp/files/key से पढ़ी जा सकती है</string>
+    <string name="root_status_unavailable">Root: उपलब्ध नहीं — Magisk/su उपयोग करें या key फ़ाइल मैन्युअल चुनें</string>
+    <string name="root_key_trying">Root से key प्राप्त हो रही है… (Magisk अनुमति माँग सकता है)</string>
+    <string name="root_key_from">Key स्रोत: %1$s</string>
+    <string name="root_key_fail_detail">Key प्राप्त नहीं हो सकी: %1$s</string>
+    <string name="no_files">कोई फ़ाइल नहीं मिली</string>
+    <string name="share_title">Edosko WP रिकवरी पैकेज</string>
+    <string name="root_key_ok">Key मिल गई</string>
+    <string name="root_key_fail">Key प्राप्त नहीं हो सकी (root नहीं)</string>
+    <string name="loading">प्रोसेस हो रहा है…</string>
+    <string name="notification_channel">बैकअप डाउनलोड</string>
+    <string name="notification_download">Edosko WP — %1$d%% डाउनलोड</string>
+    <string name="notification_starting">शुरू हो रहा है…</string>
+    <string name="notification_files_progress">%1$d/%2$d फ़ाइलें</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">अज्ञात त्रुटि</string>
+    <string name="err_unknown_short">अज्ञात</string>
+    <string name="step_continue">जारी रखें</string>
+    <string name="step_saved_backup">सहेजा गया बैकअप</string>
+    <string name="step_download_progress">जारी रखें: %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d फ़ाइलें (पूर्ण)</string>
+    <string name="step_files_count">%1$d फ़ाइलें</string>
+    <string name="step_skipped_local">छोड़ा (स्थानीय)</string>
+    <string name="step_local_backup">स्थानीय बैकअप</string>
+    <string name="step_files_local">%1$d/%2$d फ़ाइलें (स्थानीय)</string>
+    <string name="step_local_db_skipped">फ़ोन पर नहीं मिला — Drive बैकअप उपयोग होगा</string>
+    <string name="step_skipped">छोड़ा गया</string>
+    <string name="step_merged">मर्ज किया</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">कच्चा पैकेज (key नहीं)</string>
+    <string name="root_key_ready_selected">तैयार (चुनी गई)</string>
+    <string name="root_key_from_root">Root key प्राप्त</string>
+    <string name="err_no_master_token">Master token नहीं</string>
+    <string name="err_no_backups">कोई बैकअप नहीं मिला</string>
+    <string name="err_insufficient_storage">स्टोरेज अपर्याप्त (न्यूनतम 10 GB)</string>
+    <string name="err_no_backup_name">बैकअप नाम नहीं</string>
+    <string name="err_no_crypt_in_folder">बैकअप फ़ोल्डर में crypt14/crypt15 फ़ाइलें नहीं</string>
+    <string name="err_key_required">Key ज़रूरी — पहले key फ़ाइल चुनें</string>
+    <string name="err_no_db_decrypted">कोई डेटाबेस डिक्रिप्ट नहीं हो सका — key मेल नहीं खा सकती</string>
+    <string name="err_msgstore_not_found">msgstore.db नहीं मिला</string>
+    <string name="err_key_not_found">Key नहीं मिली</string>
+    <string name="err_session_not_found">सत्र नहीं मिला</string>
+    <string name="err_no_drive_backup">Drive बैकअप नहीं मिला</string>
+    <string name="err_folder_open_failed">फ़ोल्डर नहीं खुल सका</string>
+    <string name="err_wifi_lost">Wi‑Fi डिस्कनेक्ट — डाउनलोड रुक गया</string>
+    <string name="progress_files_detail">%1$d/%2$d फ़ाइलें — %3$s/%4$s GB</string>
+</resources>

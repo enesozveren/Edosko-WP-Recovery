@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">Langue</string>
+    <string name="language_system">Langue du système</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">Accueil</string>
+    <string name="home_subtitle">Récupération de sauvegarde WhatsApp Drive</string>
+    <string name="home_status_title">État</string>
+    <string name="home_status_email">Compte : %1$s</string>
+    <string name="home_status_session">Session Google : %1$s</string>
+    <string name="home_status_key">Key : %1$s</string>
+    <string name="home_status_root">Root : %1$s</string>
+    <string name="home_status_storage">Espace libre : %1$d Go%2$s</string>
+    <string name="home_yes">oui</string>
+    <string name="home_no">non</string>
+    <string name="home_progress_title">Téléchargement</string>
+    <string name="home_progress_partial">En pause : %1$d / %2$d fichiers (%3$s / %4$s Go)</string>
+    <string name="home_progress_running">Récupération en cours — %1$d%%</string>
+    <string name="home_last_result_title">Récupéré</string>
+    <string name="home_last_result_summary">%1$s — %2$d fichiers, %3$s Go — Key : %4$s</string>
+    <string name="home_last_result_hint">Vous pouvez consulter une récupération précédente pendant un téléchargement ; le téléchargement en arrière-plan continue.</string>
+    <string name="home_view_results">Ouvrir les données récupérées</string>
+    <string name="home_continue">Continuer</string>
+    <string name="home_open_recovery">Retour à la récupération</string>
+    <string name="home_new_recovery">Nouvelle récupération</string>
+    <string name="home_new_recovery_confirm">Abandonner la progression partielle du téléchargement ? Les fichiers téléchargés restent sur le disque, mais la progression sera réinitialisée.</string>
+    <string name="home_prepare">Key / préparation</string>
+    <string name="home_settings">Paramètres</string>
+    <string name="home_settings_logout">Se déconnecter de Google</string>
+    <string name="home_settings_logout_confirm">Supprimer la session enregistrée ?</string>
+    <string name="home_settings_reset">Réinitialiser les données de récupération</string>
+    <string name="home_settings_reset_confirm">Effacer les données partielles et les résultats enregistrés ? Les fichiers téléchargés ne seront pas supprimés.</string>
+    <string name="home_settings_about">À propos</string>
+    <string name="home_about_body">Edosko WP télécharge votre sauvegarde WhatsApp Google Drive, la déchiffre avec votre key et exporte le résultat. Toutes les données sont traitées uniquement sur votre appareil.</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">Fichiers téléchargés</string>
+    <string name="backup_path_copy">Copier le chemin (incl. ADB)</string>
+    <string name="backup_path_copied">Chemin du dossier copié dans le presse-papiers</string>
+    <string name="backup_folder_stats">Sur le disque : %1$d fichiers, %2$s Go</string>
+    <string name="backup_folder_stats_compare">Sur le disque : %1$d fichiers, %2$s Go — Drive : %3$d / %4$d fichiers</string>
+    <string name="backup_recent_title">Téléchargés récemment :</string>
+    <string name="backup_recent_empty">Aucun nouveau fichier pour l\'instant</string>
+    <string name="backup_folder_pending">Préparation du dossier…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">Déchiffrer les messages</string>
+    <string name="decrypt_only_hint">Téléchargement terminé. Utilisez la key de votre ancien téléphone pour déchiffrer les messages et les exporter en HTML — sans retéléchargement.</string>
+    <string name="decrypt_only_start">Déchiffrer les messages avec la key</string>
+    <string name="decrypt_only_need_key">Sélectionnez d\'abord un fichier key ou obtenez-la via root</string>
+    <string name="decrypt_only_running">Déchiffrement des messages…</string>
+    <string name="home_decrypt_only">Déchiffrer les messages avec la key</string>
+    <string name="results_decrypt_only">Déchiffrer les messages avec la key</string>
+    <string name="recovery_retry">Réessayer</string>
+    <string name="recovery_error_title">Une erreur s\'est produite</string>
+    <string name="share_zip_warning">Ce package peut contenir des données de sauvegarde WhatsApp et le contenu des messages. Partagez-le uniquement avec des personnes ou des applications de confiance. Le fichier key n\'est pas inclus dans le package.</string>
+
+    <string name="backup_select_title">Choisir la sauvegarde Drive</string>
+    <string name="backup_select_hint">Si vous avez plusieurs sauvegardes, sélectionnez le bon numéro de téléphone.</string>
+    <string name="import_backup_button">Importer un dossier de sauvegarde</string>
+    <string name="import_backup_hint">Sélectionnez un dossier de sauvegarde téléchargé (Databases + Media) — aucun retéléchargement nécessaire.</string>
+    <string name="import_backup_done">Importé : %1$d fichiers</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Récupération de sauvegarde WhatsApp</string>
+    <string name="welcome_body">Téléchargez votre sauvegarde Google Drive, déchiffrez la base de messages et consultez-la en HTML — le tout dans une seule application.</string>
+    <string name="welcome_step1">Connectez-vous avec votre compte Google</string>
+    <string name="welcome_step2">Téléchargez la sauvegarde Drive sur votre téléphone</string>
+    <string name="welcome_step3">Si vous avez une key, déchiffrez et exportez les messages</string>
+    <string name="storage_warning">Au moins 10 Go d\'espace libre requis. Disponible : %1$s Go</string>
+    <string name="storage_ok">Espace libre suffisant : %1$s Go</string>
+    <string name="wifi_required">Le téléchargement fonctionne uniquement en Wi‑Fi</string>
+    <string name="btn_start">Commencer</string>
+
+    <!-- Account -->
+    <string name="account_title">Compte Google</string>
+    <string name="account_hint">Choisissez le compte Google lié à votre sauvegarde WhatsApp</string>
+    <string name="device_info_title">Informations sur l\'appareil</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">Continuer</string>
+    <string name="no_google_account">Aucun compte Google sur cet appareil. Ajoutez-en un dans les Paramètres.</string>
+    <string name="account_pick_label">Compte sélectionné</string>
+    <string name="account_pick_button">Choisir un compte Google</string>
+    <string name="account_pick_from_list">Choisir parmi les comptes enregistrés (%1$d)</string>
+    <string name="account_not_selected">Aucun compte sélectionné pour l\'instant</string>
+    <string name="account_selected">Compte sélectionné : %1$s</string>
+    <string name="account_manual_label">E-mail (manuel)</string>
+    <string name="account_manual_hint">Saisissez l\'adresse Gmail liée à votre sauvegarde WhatsApp.</string>
+    <string name="account_show_manual">Saisir l\'e-mail manuellement</string>
+    <string name="account_invalid">Choisissez ou saisissez une adresse Google valide.</string>
+    <string name="account_help_pick_one">Plusieurs comptes trouvés — veuillez en choisir un.</string>
+    <string name="account_picker_failed">Impossible d\'ouvrir le sélecteur de compte : %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">Connexion Google</string>
+    <string name="auth_hint">Votre mot de passe est saisi sur la page Google. Edosko WP ne stocke pas votre mot de passe.</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">Connecté</string>
+    <string name="auth_failed">Échec de la connexion : %1$s</string>
+    <string name="auth_manual_token">oauth_token manuel (avancé)</string>
+    <string name="auth_manual_hint">Collez la valeur du cookie EmbeddedSetup</string>
+    <string name="auth_desktop_mode">Essayer la vue bureau</string>
+    <string name="auth_desktop_toggled">Mode navigateur changé</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">Préparer la récupération</string>
+    <string name="prep_hint">La sauvegarde principale est téléchargée depuis Google Drive. Le dossier Databases sur votre téléphone est analysé automatiquement ; si une key est disponible, les messages sont déchiffrés.</string>
+    <string name="start_recovery">Démarrer la récupération</string>
+    <string name="key_status_none">Key : pas encore (root ou choisir un fichier)</string>
+    <string name="key_status_ready">Key : prête</string>
+    <string name="key_status_imported">Key : chargée depuis un fichier et vérifiée</string>
+    <string name="key_status_root">Key : obtenue via root et vérifiée</string>
+    <string name="key_invalid">Key invalide : %1$s</string>
+    <string name="resume_hint">Téléchargement partiel : %1$d / %2$d fichiers — reprise prévue</string>
+    <string name="privacy_note">Les données sont traitées uniquement sur votre appareil ; le token est stocké chiffré.</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">Récupération en cours</string>
+    <string name="recovery_background_hint">Vous pouvez réduire l\'application ; la progression apparaît dans la notification. N\'arrêtez pas l\'application de force — le téléchargement s\'interrompra. Si vous quittez, vous pourrez reprendre plus tard.</string>
+    <string name="recovery_minimize">Réduire</string>
+    <string name="recovery_stop">Arrêter</string>
+    <string name="recovery_stop_confirm">Arrêter le téléchargement ? Les fichiers téléchargés sont conservés ; vous pourrez continuer plus tard.</string>
+    <string name="recovery_stopped">Récupération arrêtée. Vous pouvez continuer depuis l\'écran de préparation.</string>
+    <string name="recovery_back_hint">La récupération continue en arrière-plan</string>
+    <string name="recovery_resume_view">Le téléchargement continue en arrière-plan — progression ci-dessous</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">Lister les sauvegardes</string>
+    <string name="step_download">Télécharger depuis Drive</string>
+    <string name="step_local_db">Databases locales</string>
+    <string name="step_root_key">Fichier key</string>
+    <string name="step_decrypt">Déchiffrer crypt14</string>
+    <string name="step_merge">Fusion incrémentielle</string>
+    <string name="step_export">Créer l\'export</string>
+    <string name="status_pending">En attente</string>
+    <string name="status_running">En cours…</string>
+    <string name="status_done">Terminé</string>
+    <string name="status_skipped">Ignoré</string>
+    <string name="status_failed">Erreur</string>
+    <string name="import_key">Choisir un fichier key</string>
+    <string name="pick_folder">Choisir le dossier manuellement</string>
+    <string name="folder_scanning">Recherche du dossier Databases…</string>
+    <string name="folder_auto_found">Trouvé automatiquement : %1$d fichiers (%2$s)</string>
+    <string name="folder_not_found">Databases introuvables sur le téléphone — ce n\'est pas grave, la sauvegarde Drive sera téléchargée</string>
+    <string name="folder_manual_selected">Sélectionné manuellement : %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">Terminé</string>
+    <string name="results_share">Partager le package</string>
+    <string name="results_open_html">Ouvrir HTML</string>
+    <string name="key_missing_note">Le déchiffrement a été ignoré car aucune key n\'était disponible. Réessayez lorsque vous en aurez une.</string>
+    <string name="results_download_still_running">Note : un autre téléchargement de récupération est encore en cours en arrière-plan.</string>
+    <string name="results_summary_email">E-mail : %1$s</string>
+    <string name="results_summary_downloaded">Téléchargé : %1$d fichiers</string>
+    <string name="results_summary_size">Taille : %1$s Go</string>
+    <string name="results_summary_key">Key : %1$s</string>
+    <string name="results_summary_db">DB : %1$s</string>
+    <string name="results_summary_package">Package : %1$s</string>
+    <string name="results_warnings_title">Avertissements :</string>
+    <string name="results_last_error">Dernière erreur : %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">Recherche de Databases…</string>
+    <string name="folder_selected">Dossier sélectionné : %1$s</string>
+    <string name="file_count">Fichiers trouvés : %1$d</string>
+    <string name="zip_and_share">Créer un zip et partager</string>
+    <string name="try_root_key">Obtenir la key via root</string>
+    <string name="root_status_checking">Vérification du root…</string>
+    <string name="root_status_available">Root : disponible — la key peut être lue depuis /data/data/com.whatsapp/files/key</string>
+    <string name="root_status_unavailable">Root : indisponible — utilisez Magisk/su ou sélectionnez le fichier key manuellement</string>
+    <string name="root_key_trying">Obtention de la key via root… (Magisk peut demander une autorisation)</string>
+    <string name="root_key_from">Source de la key : %1$s</string>
+    <string name="root_key_fail_detail">Impossible d\'obtenir la key : %1$s</string>
+    <string name="no_files">Aucun fichier trouvé</string>
+    <string name="share_title">Package de récupération Edosko WP</string>
+    <string name="root_key_ok">Key trouvée</string>
+    <string name="root_key_fail">Impossible d\'obtenir la key (pas de root)</string>
+    <string name="loading">Traitement…</string>
+    <string name="notification_channel">Téléchargement de sauvegarde</string>
+    <string name="notification_download">Edosko WP — Téléchargement %1$d%%</string>
+    <string name="notification_starting">Démarrage…</string>
+    <string name="notification_files_progress">%1$d/%2$d fichiers</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">Erreur inconnue</string>
+    <string name="err_unknown_short">Inconnu</string>
+    <string name="step_continue">Continuer</string>
+    <string name="step_saved_backup">Sauvegarde enregistrée</string>
+    <string name="step_download_progress">Continuer : %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d fichiers (complet)</string>
+    <string name="step_files_count">%1$d fichiers</string>
+    <string name="step_skipped_local">Ignoré (local)</string>
+    <string name="step_local_backup">Sauvegarde locale</string>
+    <string name="step_files_local">%1$d/%2$d fichiers (local)</string>
+    <string name="step_local_db_skipped">Introuvable sur le téléphone — la sauvegarde Drive sera utilisée</string>
+    <string name="step_skipped">Ignoré</string>
+    <string name="step_merged">Fusionné</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">Package brut (sans key)</string>
+    <string name="root_key_ready_selected">Prête (sélectionnée)</string>
+    <string name="root_key_from_root">Key root obtenue</string>
+    <string name="err_no_master_token">Aucun master token</string>
+    <string name="err_no_backups">Aucune sauvegarde trouvée</string>
+    <string name="err_insufficient_storage">Espace insuffisant (min. 10 Go)</string>
+    <string name="err_no_backup_name">Aucun nom de sauvegarde</string>
+    <string name="err_no_crypt_in_folder">Aucun fichier crypt14/crypt15 dans le dossier de sauvegarde</string>
+    <string name="err_key_required">Key requise — sélectionnez d\'abord un fichier key</string>
+    <string name="err_no_db_decrypted">Aucune base de données n\'a pu être déchiffrée — la key ne correspond peut-être pas</string>
+    <string name="err_msgstore_not_found">msgstore.db introuvable</string>
+    <string name="err_key_not_found">Key introuvable</string>
+    <string name="err_session_not_found">Session introuvable</string>
+    <string name="err_no_drive_backup">Aucune sauvegarde Drive trouvée</string>
+    <string name="err_folder_open_failed">Impossible d\'ouvrir le dossier</string>
+    <string name="err_wifi_lost">Wi‑Fi déconnecté — téléchargement arrêté</string>
+    <string name="progress_files_detail">%1$d/%2$d fichiers — %3$s/%4$s Go</string>
+</resources>

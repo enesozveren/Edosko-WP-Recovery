@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">اللغة</string>
+    <string name="language_system">الافتراضي للنظام</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">الرئيسية</string>
+    <string name="home_subtitle">استعادة نسخة WhatsApp الاحتياطية من Drive</string>
+    <string name="home_status_title">الحالة</string>
+    <string name="home_status_email">الحساب: %1$s</string>
+    <string name="home_status_session">جلسة Google: %1$s</string>
+    <string name="home_status_key">Key: %1$s</string>
+    <string name="home_status_root">Root: %1$s</string>
+    <string name="home_status_storage">المساحة المتاحة: %1$d جيجابايت%2$s</string>
+    <string name="home_yes">نعم</string>
+    <string name="home_no">لا</string>
+    <string name="home_progress_title">التنزيل</string>
+    <string name="home_progress_partial">متوقف مؤقتًا: %1$d / %2$d ملف (%3$s / %4$s جيجابايت)</string>
+    <string name="home_progress_running">الاستعادة جارية — %1$d%%</string>
+    <string name="home_last_result_title">تمت الاستعادة</string>
+    <string name="home_last_result_summary">%1$s — %2$d ملف، %3$s جيجابايت — Key: %4$s</string>
+    <string name="home_last_result_hint">يمكنك عرض استعادة سابقة أثناء التنزيل؛ يستمر التنزيل في الخلفية.</string>
+    <string name="home_view_results">فتح البيانات المستعادة</string>
+    <string name="home_continue">متابعة</string>
+    <string name="home_open_recovery">العودة إلى الاستعادة</string>
+    <string name="home_new_recovery">استعادة جديدة</string>
+    <string name="home_new_recovery_confirm">هل تريد تجاهل تقدم التنزيل الجزئي؟ تبقى الملفات المنزّلة على الجهاز، لكن سيتم إعادة ضبط التقدم.</string>
+    <string name="home_prepare">Key / الإعداد</string>
+    <string name="home_settings">الإعدادات</string>
+    <string name="home_settings_logout">تسجيل الخروج من Google</string>
+    <string name="home_settings_logout_confirm">هل تريد إزالة الجلسة المحفوظة؟</string>
+    <string name="home_settings_reset">إعادة ضبط بيانات الاستعادة</string>
+    <string name="home_settings_reset_confirm">هل تريد مسح البيانات الجزئية والنتائج المحفوظة؟ لن تُحذف الملفات المنزّلة.</string>
+    <string name="home_settings_about">حول التطبيق</string>
+    <string name="home_about_body">ينزّل Edosko WP نسختك الاحتياطية من WhatsApp على Google Drive، ويفك تشفيرها باستخدام Key، ثم يصدّر النتيجة. تُعالَج جميع البيانات على جهازك فقط.</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">الملفات المنزّلة</string>
+    <string name="backup_path_copy">نسخ المسار (يشمل ADB)</string>
+    <string name="backup_path_copied">تم نسخ مسار المجلد إلى الحافظة</string>
+    <string name="backup_folder_stats">على الجهاز: %1$d ملف، %2$s جيجابايت</string>
+    <string name="backup_folder_stats_compare">على الجهاز: %1$d ملف، %2$s جيجابايت — Drive: %3$d / %4$d ملف</string>
+    <string name="backup_recent_title">تم تنزيلها مؤخرًا:</string>
+    <string name="backup_recent_empty">لا توجد ملفات جديدة بعد</string>
+    <string name="backup_folder_pending">جارٍ إعداد المجلد…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">فك تشفير الرسائل</string>
+    <string name="decrypt_only_hint">اكتمل التنزيل. استخدم Key من هاتفك القديم لفك تشفير الرسائل وتصدير HTML — دون إعادة التنزيل.</string>
+    <string name="decrypt_only_start">فك تشفير الرسائل باستخدام Key</string>
+    <string name="decrypt_only_need_key">اختر ملف Key أولًا أو احصل عليه عبر root</string>
+    <string name="decrypt_only_running">جارٍ فك تشفير الرسائل…</string>
+    <string name="home_decrypt_only">فك تشفير الرسائل باستخدام Key</string>
+    <string name="results_decrypt_only">فك تشفير الرسائل باستخدام Key</string>
+    <string name="recovery_retry">إعادة المحاولة</string>
+    <string name="recovery_error_title">حدث خطأ</string>
+    <string name="share_zip_warning">قد يحتوي هذا الحزمة على بيانات نسخة WhatsApp الاحتياطية ومحتوى الرسائل. شاركه فقط مع أشخاص أو تطبيقات تثق بها. ملف Key غير مضمّن في الحزمة.</string>
+
+    <string name="backup_select_title">اختيار نسخة Drive الاحتياطية</string>
+    <string name="backup_select_hint">إذا كان لديك عدة نسخ احتياطية، اختر رقم الهاتف الصحيح.</string>
+    <string name="import_backup_button">استيراد مجلد النسخة الاحتياطية</string>
+    <string name="import_backup_hint">اختر مجلد نسخة احتياطية منزّلة (Databases + Media) — دون الحاجة إلى إعادة التنزيل.</string>
+    <string name="import_backup_done">تم الاستيراد: %1$d ملف</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">استعادة نسخة WhatsApp الاحتياطية</string>
+    <string name="welcome_body">نزّل نسختك الاحتياطية من Google Drive، وفك تشفير قاعدة الرسائل، واعرضها كـ HTML — كل ذلك في تطبيق واحد.</string>
+    <string name="welcome_step1">سجّل الدخول بحساب Google</string>
+    <string name="welcome_step2">نزّل النسخة الاحتياطية من Drive إلى هاتفك</string>
+    <string name="welcome_step3">إذا كان لديك Key، فك تشفير الرسائل وصدّرها</string>
+    <string name="storage_warning">يلزم 10 جيجابايت على الأقل من المساحة المتاحة. المتاح: %1$s جيجابايت</string>
+    <string name="storage_ok">مساحة كافية: %1$s جيجابايت</string>
+    <string name="wifi_required">يعمل التنزيل عبر Wi‑Fi فقط</string>
+    <string name="btn_start">البدء</string>
+
+    <!-- Account -->
+    <string name="account_title">حساب Google</string>
+    <string name="account_hint">اختر حساب Google المرتبط بنسخة WhatsApp الاحتياطية</string>
+    <string name="device_info_title">معلومات الجهاز</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">متابعة</string>
+    <string name="no_google_account">لا يوجد حساب Google على هذا الجهاز. أضِف حسابًا من الإعدادات.</string>
+    <string name="account_pick_label">الحساب المحدد</string>
+    <string name="account_pick_button">اختيار حساب Google</string>
+    <string name="account_pick_from_list">اختيار من الحسابات المحفوظة (%1$d)</string>
+    <string name="account_not_selected">لم يُحدَّد حساب بعد</string>
+    <string name="account_selected">الحساب المحدد: %1$s</string>
+    <string name="account_manual_label">البريد الإلكتروني (يدوي)</string>
+    <string name="account_manual_hint">أدخل عنوان Gmail المرتبط بنسخة WhatsApp الاحتياطية.</string>
+    <string name="account_show_manual">إدخال البريد يدويًا</string>
+    <string name="account_invalid">اختر أو أدخل بريد Google صالحًا.</string>
+    <string name="account_help_pick_one">تم العثور على عدة حسابات — اختر واحدًا.</string>
+    <string name="account_picker_failed">تعذّر فتح منتقي الحساب: %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">تسجيل الدخول إلى Google</string>
+    <string name="auth_hint">تُدخل كلمة المرور في صفحة Google. لا يخزّن Edosko WP كلمة مرورك.</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">تم تسجيل الدخول</string>
+    <string name="auth_failed">فشل تسجيل الدخول: %1$s</string>
+    <string name="auth_manual_token">oauth_token يدوي (متقدّم)</string>
+    <string name="auth_manual_hint">الصق قيمة cookie EmbeddedSetup</string>
+    <string name="auth_desktop_mode">تجربة عرض سطح المكتب</string>
+    <string name="auth_desktop_toggled">تم تبديل وضع المتصفح</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">إعداد الاستعادة</string>
+    <string name="prep_hint">تُنزَّل النسخة الاحتياطية الرئيسية من Google Drive. يُفحَص مجلد Databases على هاتفك تلقائيًا؛ وإذا كان Key متاحًا، تُفك تشفير الرسائل.</string>
+    <string name="start_recovery">بدء الاستعادة</string>
+    <string name="key_status_none">Key: غير متوفر بعد (root أو اختيار ملف)</string>
+    <string name="key_status_ready">Key: جاهز</string>
+    <string name="key_status_imported">Key: تم تحميله من ملف والتحقق منه</string>
+    <string name="key_status_root">Key: تم الحصول عليه عبر root والتحقق منه</string>
+    <string name="key_invalid">Key غير صالح: %1$s</string>
+    <string name="resume_hint">تنزيل جزئي: %1$d / %2$d ملف — سيتم الاستئناف</string>
+    <string name="privacy_note">تُعالَج البيانات على جهازك فقط؛ ويُخزَّن الرمز المميز (token) مشفّرًا.</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">الاستعادة جارية</string>
+    <string name="recovery_background_hint">يمكنك تصغير التطبيق؛ يظهر التقدم في الإشعار. لا تُوقِف التطبيق بالقوة — سيتوقف التنزيل. إذا خرجت، يمكنك الاستئناف لاحقًا.</string>
+    <string name="recovery_minimize">تصغير</string>
+    <string name="recovery_stop">إيقاف</string>
+    <string name="recovery_stop_confirm">هل تريد إيقاف التنزيل؟ تبقى الملفات المنزّلة؛ ويمكنك المتابعة لاحقًا.</string>
+    <string name="recovery_stopped">تم إيقاف الاستعادة. يمكنك المتابعة من شاشة الإعداد.</string>
+    <string name="recovery_back_hint">تستمر الاستعادة في الخلفية</string>
+    <string name="recovery_resume_view">يستمر التنزيل في الخلفية — التقدم أدناه</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">عرض النسخ الاحتياطية</string>
+    <string name="step_download">التنزيل من Drive</string>
+    <string name="step_local_db">Databases المحلية</string>
+    <string name="step_root_key">ملف Key</string>
+    <string name="step_decrypt">فك تشفير crypt14</string>
+    <string name="step_merge">دمج تدريجي</string>
+    <string name="step_export">إنشاء التصدير</string>
+    <string name="status_pending">في الانتظار</string>
+    <string name="status_running">جارٍ التنفيذ…</string>
+    <string name="status_done">تم</string>
+    <string name="status_skipped">تم التخطي</string>
+    <string name="status_failed">خطأ</string>
+    <string name="import_key">اختيار ملف Key</string>
+    <string name="pick_folder">اختيار المجلد يدويًا</string>
+    <string name="folder_scanning">جارٍ البحث عن مجلد Databases…</string>
+    <string name="folder_auto_found">تم العثور عليه تلقائيًا: %1$d ملف (%2$s)</string>
+    <string name="folder_not_found">لم يُعثَر على Databases على الهاتف — لا بأس، ستُنزَّل النسخة الاحتياطية من Drive</string>
+    <string name="folder_manual_selected">تم الاختيار يدويًا: %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">اكتمل</string>
+    <string name="results_share">مشاركة الحزمة</string>
+    <string name="results_open_html">فتح HTML</string>
+    <string name="key_missing_note">تم تخطي فك التشفير لعدم توفر Key. أعد المحاولة عند توفر Key.</string>
+    <string name="results_download_still_running">ملاحظة: تنزيل استعادة آخر لا يزال يعمل في الخلفية.</string>
+    <string name="results_summary_email">البريد: %1$s</string>
+    <string name="results_summary_downloaded">تم التنزيل: %1$d ملف</string>
+    <string name="results_summary_size">الحجم: %1$s جيجابايت</string>
+    <string name="results_summary_key">Key: %1$s</string>
+    <string name="results_summary_db">DB: %1$s</string>
+    <string name="results_summary_package">الحزمة: %1$s</string>
+    <string name="results_warnings_title">تحذيرات:</string>
+    <string name="results_last_error">آخر خطأ: %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">جارٍ البحث عن Databases…</string>
+    <string name="folder_selected">المجلد المحدد: %1$s</string>
+    <string name="file_count">الملفات الموجودة: %1$d</string>
+    <string name="zip_and_share">إنشاء zip ومشاركته</string>
+    <string name="try_root_key">الحصول على Key عبر root</string>
+    <string name="root_status_checking">جارٍ التحقق من root…</string>
+    <string name="root_status_available">Root: متاح — يمكن قراءة Key من /data/data/com.whatsapp/files/key</string>
+    <string name="root_status_unavailable">Root: غير متاح — استخدم Magisk/su أو اختر ملف Key يدويًا</string>
+    <string name="root_key_trying">جارٍ الحصول على Key عبر root… (قد يطلب Magisk إذنًا)</string>
+    <string name="root_key_from">مصدر Key: %1$s</string>
+    <string name="root_key_fail_detail">تعذّر الحصول على Key: %1$s</string>
+    <string name="no_files">لم يُعثَر على ملفات</string>
+    <string name="share_title">حزمة استعادة Edosko WP</string>
+    <string name="root_key_ok">تم العثور على Key</string>
+    <string name="root_key_fail">تعذّر الحصول على Key (لا root)</string>
+    <string name="loading">جارٍ المعالجة…</string>
+    <string name="notification_channel">تنزيل النسخة الاحتياطية</string>
+    <string name="notification_download">Edosko WP — التنزيل %1$d%%</string>
+    <string name="notification_starting">جارٍ البدء…</string>
+    <string name="notification_files_progress">%1$d/%2$d ملف</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">خطأ غير معروف</string>
+    <string name="err_unknown_short">غير معروف</string>
+    <string name="step_continue">متابعة</string>
+    <string name="step_saved_backup">نسخة احتياطية محفوظة</string>
+    <string name="step_download_progress">متابعة: %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d ملف (مكتمل)</string>
+    <string name="step_files_count">%1$d ملف</string>
+    <string name="step_skipped_local">تم التخطي (محلي)</string>
+    <string name="step_local_backup">نسخة احتياطية محلية</string>
+    <string name="step_files_local">%1$d/%2$d ملف (محلي)</string>
+    <string name="step_local_db_skipped">غير موجود على الهاتف — ستُستخدم نسخة Drive الاحتياطية</string>
+    <string name="step_skipped">تم التخطي</string>
+    <string name="step_merged">تم الدمج</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">حزمة خام (بدون Key)</string>
+    <string name="root_key_ready_selected">جاهز (محدد)</string>
+    <string name="root_key_from_root">تم الحصول على Root key</string>
+    <string name="err_no_master_token">لا يوجد master token</string>
+    <string name="err_no_backups">لم تُعثَر على نسخة احتياطية</string>
+    <string name="err_insufficient_storage">مساحة غير كافية (10 جيجابايت كحد أدنى)</string>
+    <string name="err_no_backup_name">لا يوجد اسم للنسخة الاحتياطية</string>
+    <string name="err_no_crypt_in_folder">لا توجد ملفات crypt14/crypt15 في مجلد النسخة الاحتياطية</string>
+    <string name="err_key_required">Key مطلوب — اختر ملف Key أولًا</string>
+    <string name="err_no_db_decrypted">تعذّر فك تشفير أي قاعدة بيانات — قد لا يطابق Key</string>
+    <string name="err_msgstore_not_found">msgstore.db غير موجود</string>
+    <string name="err_key_not_found">Key غير موجود</string>
+    <string name="err_session_not_found">الجلسة غير موجودة</string>
+    <string name="err_no_drive_backup">لم تُعثَر على نسخة Drive الاحتياطية</string>
+    <string name="err_folder_open_failed">تعذّر فتح المجلد</string>
+    <string name="err_wifi_lost">انقطع Wi‑Fi — توقف التنزيل</string>
+    <string name="progress_files_detail">%1$d/%2$d ملف — %3$s/%4$s جيجابايت</string>
+</resources>

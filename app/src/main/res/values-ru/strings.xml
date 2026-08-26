@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">Язык</string>
+    <string name="language_system">Системный по умолчанию</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">Главная</string>
+    <string name="home_subtitle">Восстановление резервной копии WhatsApp из Drive</string>
+    <string name="home_status_title">Статус</string>
+    <string name="home_status_email">Аккаунт: %1$s</string>
+    <string name="home_status_session">Сессия Google: %1$s</string>
+    <string name="home_status_key">Key: %1$s</string>
+    <string name="home_status_root">Root: %1$s</string>
+    <string name="home_status_storage">Свободно: %1$d ГБ%2$s</string>
+    <string name="home_yes">да</string>
+    <string name="home_no">нет</string>
+    <string name="home_progress_title">Загрузка</string>
+    <string name="home_progress_partial">Пауза: %1$d / %2$d файлов (%3$s / %4$s ГБ)</string>
+    <string name="home_progress_running">Восстановление — %1$d%%</string>
+    <string name="home_last_result_title">Восстановлено</string>
+    <string name="home_last_result_summary">%1$s — %2$d файлов, %3$s ГБ — Key: %4$s</string>
+    <string name="home_last_result_hint">Можно просмотреть предыдущее восстановление во время загрузки — фоновая загрузка продолжится.</string>
+    <string name="home_view_results">Открыть восстановленные данные</string>
+    <string name="home_continue">Продолжить</string>
+    <string name="home_open_recovery">Вернуться к восстановлению</string>
+    <string name="home_new_recovery">Новое восстановление</string>
+    <string name="home_new_recovery_confirm">Сбросить частичный прогресс загрузки? Скачанные файлы останутся на диске, но прогресс будет сброшен.</string>
+    <string name="home_prepare">Key / подготовка</string>
+    <string name="home_settings">Настройки</string>
+    <string name="home_settings_logout">Выйти из Google</string>
+    <string name="home_settings_logout_confirm">Удалить сохранённую сессию?</string>
+    <string name="home_settings_reset">Сбросить данные восстановления</string>
+    <string name="home_settings_reset_confirm">Очистить частичные и сохранённые результаты? Скачанные файлы не удаляются.</string>
+    <string name="home_settings_about">О приложении</string>
+    <string name="home_about_body">Edosko WP загружает резервную копию WhatsApp из Google Drive, расшифровывает её с помощью key и экспортирует результат. Все данные обрабатываются только на вашем устройстве.</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">Скачанные файлы</string>
+    <string name="backup_path_copy">Копировать путь (вкл. ADB)</string>
+    <string name="backup_path_copied">Путь к папке скопирован в буфер обмена</string>
+    <string name="backup_folder_stats">На диске: %1$d файлов, %2$s ГБ</string>
+    <string name="backup_folder_stats_compare">На диске: %1$d файлов, %2$s ГБ — Drive: %3$d / %4$d файлов</string>
+    <string name="backup_recent_title">Недавно скачанные:</string>
+    <string name="backup_recent_empty">Новых файлов пока нет</string>
+    <string name="backup_folder_pending">Подготовка папки…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">Расшифровать сообщения</string>
+    <string name="decrypt_only_hint">Загрузка завершена. Используйте key со старого телефона, чтобы расшифровать сообщения и экспортировать HTML — без повторной загрузки.</string>
+    <string name="decrypt_only_start">Расшифровать сообщения с key</string>
+    <string name="decrypt_only_need_key">Сначала выберите файл key или получите его через root</string>
+    <string name="decrypt_only_running">Расшифровка сообщений…</string>
+    <string name="home_decrypt_only">Расшифровать сообщения с key</string>
+    <string name="results_decrypt_only">Расшифровать сообщения с key</string>
+    <string name="recovery_retry">Повторить</string>
+    <string name="recovery_error_title">Произошла ошибка</string>
+    <string name="share_zip_warning">Этот пакет может содержать данные резервной копии WhatsApp и содержимое сообщений. Делитесь только с людьми и приложениями, которым доверяете. Файл key в пакет не входит.</string>
+
+    <string name="backup_select_title">Выбрать резервную копию Drive</string>
+    <string name="backup_select_hint">Если у вас несколько резервных копий, выберите правильный номер телефона.</string>
+    <string name="import_backup_button">Импортировать папку резервной копии</string>
+    <string name="import_backup_hint">Выберите скачанную папку резервной копии (Databases + Media) — повторная загрузка не нужна.</string>
+    <string name="import_backup_done">Импортировано: %1$d файлов</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Восстановление резервной копии WhatsApp</string>
+    <string name="welcome_body">Скачайте резервную копию из Google Drive, расшифруйте базу сообщений и просмотрите её в HTML — всё в одном приложении.</string>
+    <string name="welcome_step1">Войдите в аккаунт Google</string>
+    <string name="welcome_step2">Скачайте резервную копию Drive на телефон</string>
+    <string name="welcome_step3">Если есть key — расшифруйте и экспортируйте сообщения</string>
+    <string name="storage_warning">Нужно минимум 10 ГБ свободного места. Доступно: %1$s ГБ</string>
+    <string name="storage_ok">Достаточно свободного места: %1$s ГБ</string>
+    <string name="wifi_required">Загрузка работает только по Wi‑Fi</string>
+    <string name="btn_start">Начать</string>
+
+    <!-- Account -->
+    <string name="account_title">Аккаунт Google</string>
+    <string name="account_hint">Выберите аккаунт Google, связанный с резервной копией WhatsApp</string>
+    <string name="device_info_title">Информация об устройстве</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">Продолжить</string>
+    <string name="no_google_account">На устройстве нет аккаунта Google. Добавьте его в настройках.</string>
+    <string name="account_pick_label">Выбранный аккаунт</string>
+    <string name="account_pick_button">Выбрать аккаунт Google</string>
+    <string name="account_pick_from_list">Выбрать из сохранённых (%1$d)</string>
+    <string name="account_not_selected">Аккаунт ещё не выбран</string>
+    <string name="account_selected">Выбранный аккаунт: %1$s</string>
+    <string name="account_manual_label">Email (вручную)</string>
+    <string name="account_manual_hint">Введите адрес Gmail, связанный с резервной копией WhatsApp.</string>
+    <string name="account_show_manual">Ввести email вручную</string>
+    <string name="account_invalid">Выберите или введите действительный email Google.</string>
+    <string name="account_help_pick_one">Найдено несколько аккаунтов — выберите один.</string>
+    <string name="account_picker_failed">Не удалось открыть выбор аккаунта: %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">Вход в Google</string>
+    <string name="auth_hint">Пароль вводится на странице Google. Edosko WP не сохраняет ваш пароль.</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">Вход выполнен</string>
+    <string name="auth_failed">Ошибка входа: %1$s</string>
+    <string name="auth_manual_token">Ручной oauth_token (расширенный режим)</string>
+    <string name="auth_manual_hint">Вставьте значение cookie EmbeddedSetup</string>
+    <string name="auth_desktop_mode">Попробовать версию для ПК</string>
+    <string name="auth_desktop_toggled">Режим браузера изменён</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">Подготовка восстановления</string>
+    <string name="prep_hint">Основная резервная копия загружается из Google Drive. Папка Databases на телефоне сканируется автоматически; если key доступен, сообщения расшифровываются.</string>
+    <string name="start_recovery">Начать восстановление</string>
+    <string name="key_status_none">Key: пока нет (root или выбрать файл)</string>
+    <string name="key_status_ready">Key: готов</string>
+    <string name="key_status_imported">Key: загружен из файла и проверен</string>
+    <string name="key_status_root">Key: получен через root и проверен</string>
+    <string name="key_invalid">Недействительный key: %1$s</string>
+    <string name="resume_hint">Частичная загрузка: %1$d / %2$d файлов — будет продолжена</string>
+    <string name="privacy_note">Данные обрабатываются только на устройстве; токен хранится в зашифрованном виде.</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">Восстановление выполняется</string>
+    <string name="recovery_background_hint">Можно свернуть приложение — прогресс отображается в уведомлении. Не принудительно останавливайте приложение — загрузка прервётся. При выходе можно продолжить позже.</string>
+    <string name="recovery_minimize">Свернуть</string>
+    <string name="recovery_stop">Остановить</string>
+    <string name="recovery_stop_confirm">Остановить загрузку? Скачанные файлы сохранятся; можно продолжить позже.</string>
+    <string name="recovery_stopped">Восстановление остановлено. Продолжить можно с экрана подготовки.</string>
+    <string name="recovery_back_hint">Восстановление продолжается в фоне</string>
+    <string name="recovery_resume_view">Загрузка продолжается в фоне — прогресс ниже</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">Список резервных копий</string>
+    <string name="step_download">Загрузка из Drive</string>
+    <string name="step_local_db">Локальные Databases</string>
+    <string name="step_root_key">Файл key</string>
+    <string name="step_decrypt">Расшифровка crypt14</string>
+    <string name="step_merge">Инкрементальное слияние</string>
+    <string name="step_export">Создание экспорта</string>
+    <string name="status_pending">Ожидание</string>
+    <string name="status_running">Выполняется…</string>
+    <string name="status_done">Готово</string>
+    <string name="status_skipped">Пропущено</string>
+    <string name="status_failed">Ошибка</string>
+    <string name="import_key">Выбрать файл key</string>
+    <string name="pick_folder">Выбрать папку вручную</string>
+    <string name="folder_scanning">Поиск папки Databases…</string>
+    <string name="folder_auto_found">Найдено автоматически: %1$d файлов (%2$s)</string>
+    <string name="folder_not_found">Databases на телефоне не найдены — это нормально, резервная копия Drive будет загружена</string>
+    <string name="folder_manual_selected">Выбрано вручную: %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">Готово</string>
+    <string name="results_share">Поделиться пакетом</string>
+    <string name="results_open_html">Открыть HTML</string>
+    <string name="key_missing_note">Расшифровка пропущена — key недоступен. Повторите, когда key будет.</string>
+    <string name="results_download_still_running">Примечание: другая загрузка восстановления всё ещё выполняется в фоне.</string>
+    <string name="results_summary_email">Email: %1$s</string>
+    <string name="results_summary_downloaded">Загружено: %1$d файлов</string>
+    <string name="results_summary_size">Размер: %1$s ГБ</string>
+    <string name="results_summary_key">Key: %1$s</string>
+    <string name="results_summary_db">DB: %1$s</string>
+    <string name="results_summary_package">Пакет: %1$s</string>
+    <string name="results_warnings_title">Предупреждения:</string>
+    <string name="results_last_error">Последняя ошибка: %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">Поиск Databases…</string>
+    <string name="folder_selected">Выбранная папка: %1$s</string>
+    <string name="file_count">Найдено файлов: %1$d</string>
+    <string name="zip_and_share">Создать zip и поделиться</string>
+    <string name="try_root_key">Получить key через root</string>
+    <string name="root_status_checking">Проверка root…</string>
+    <string name="root_status_available">Root: доступен — key можно прочитать из /data/data/com.whatsapp/files/key</string>
+    <string name="root_status_unavailable">Root: недоступен — используйте Magisk/su или выберите файл key вручную</string>
+    <string name="root_key_trying">Получение key через root… (Magisk может запросить разрешение)</string>
+    <string name="root_key_from">Источник key: %1$s</string>
+    <string name="root_key_fail_detail">Не удалось получить key: %1$s</string>
+    <string name="no_files">Файлы не найдены</string>
+    <string name="share_title">Пакет восстановления Edosko WP</string>
+    <string name="root_key_ok">Key найден</string>
+    <string name="root_key_fail">Не удалось получить key (нет root)</string>
+    <string name="loading">Обработка…</string>
+    <string name="notification_channel">Загрузка резервной копии</string>
+    <string name="notification_download">Edosko WP — Загрузка %1$d%%</string>
+    <string name="notification_starting">Запуск…</string>
+    <string name="notification_files_progress">%1$d/%2$d файлов</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">Неизвестная ошибка</string>
+    <string name="err_unknown_short">Неизвестно</string>
+    <string name="step_continue">Продолжить</string>
+    <string name="step_saved_backup">Сохранённая резервная копия</string>
+    <string name="step_download_progress">Продолжить: %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d файлов (полностью)</string>
+    <string name="step_files_count">%1$d файлов</string>
+    <string name="step_skipped_local">Пропущено (локально)</string>
+    <string name="step_local_backup">Локальная резервная копия</string>
+    <string name="step_files_local">%1$d/%2$d файлов (локально)</string>
+    <string name="step_local_db_skipped">На телефоне не найдено — будет использована резервная копия Drive</string>
+    <string name="step_skipped">Пропущено</string>
+    <string name="step_merged">Объединено</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">Исходный пакет (без key)</string>
+    <string name="root_key_ready_selected">Готов (выбран)</string>
+    <string name="root_key_from_root">Root key получен</string>
+    <string name="err_no_master_token">Нет master token</string>
+    <string name="err_no_backups">Резервная копия не найдена</string>
+    <string name="err_insufficient_storage">Недостаточно места (мин. 10 ГБ)</string>
+    <string name="err_no_backup_name">Нет имени резервной копии</string>
+    <string name="err_no_crypt_in_folder">В папке резервной копии нет файлов crypt14/crypt15</string>
+    <string name="err_key_required">Нужен key — сначала выберите файл key</string>
+    <string name="err_no_db_decrypted">Не удалось расшифровать базу данных — возможно, key не подходит</string>
+    <string name="err_msgstore_not_found">msgstore.db не найден</string>
+    <string name="err_key_not_found">Key не найден</string>
+    <string name="err_session_not_found">Сессия не найдена</string>
+    <string name="err_no_drive_backup">Резервная копия Drive не найдена</string>
+    <string name="err_folder_open_failed">Не удалось открыть папку</string>
+    <string name="err_wifi_lost">Wi‑Fi отключён — загрузка остановлена</string>
+    <string name="progress_files_detail">%1$d/%2$d файлов — %3$s/%4$s ГБ</string>
+</resources>

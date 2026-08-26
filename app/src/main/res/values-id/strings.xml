@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">Bahasa</string>
+    <string name="language_system">Bawaan sistem</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">Beranda</string>
+    <string name="home_subtitle">Pemulihan cadangan WhatsApp dari Drive</string>
+    <string name="home_status_title">Status</string>
+    <string name="home_status_email">Akun: %1$s</string>
+    <string name="home_status_session">Sesi Google: %1$s</string>
+    <string name="home_status_key">Key: %1$s</string>
+    <string name="home_status_root">Root: %1$s</string>
+    <string name="home_status_storage">Ruang kosong: %1$d GB%2$s</string>
+    <string name="home_yes">ya</string>
+    <string name="home_no">tidak</string>
+    <string name="home_progress_title">Unduhan</string>
+    <string name="home_progress_partial">Dijeda: %1$d / %2$d file (%3$s / %4$s GB)</string>
+    <string name="home_progress_running">Pemulihan sedang berjalan — %1$d%%</string>
+    <string name="home_last_result_title">Dipulihkan</string>
+    <string name="home_last_result_summary">%1$s — %2$d file, %3$s GB — Key: %4$s</string>
+    <string name="home_last_result_hint">Anda dapat melihat pemulihan sebelumnya saat unduhan berjalan; unduhan latar belakang tetap berlanjut.</string>
+    <string name="home_view_results">Buka data yang dipulihkan</string>
+    <string name="home_continue">Lanjutkan</string>
+    <string name="home_open_recovery">Kembali ke pemulihan</string>
+    <string name="home_new_recovery">Pemulihan baru</string>
+    <string name="home_new_recovery_confirm">Buang progres unduhan yang belum selesai? File yang sudah diunduh tetap tersimpan, tetapi progres akan direset.</string>
+    <string name="home_prepare">Key / persiapan</string>
+    <string name="home_settings">Pengaturan</string>
+    <string name="home_settings_logout">Keluar dari Google</string>
+    <string name="home_settings_logout_confirm">Hapus sesi yang tersimpan?</string>
+    <string name="home_settings_reset">Reset data pemulihan</string>
+    <string name="home_settings_reset_confirm">Hapus data parsial dan hasil yang tersimpan? File yang sudah diunduh tidak dihapus.</string>
+    <string name="home_settings_about">Tentang</string>
+    <string name="home_about_body">Edosko WP mengunduh cadangan WhatsApp Anda dari Google Drive, mendekripsinya dengan key Anda, lalu mengekspor hasilnya. Semua data diproses hanya di perangkat Anda.</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">File yang diunduh</string>
+    <string name="backup_path_copy">Salin path (termasuk ADB)</string>
+    <string name="backup_path_copied">Path folder disalin ke clipboard</string>
+    <string name="backup_folder_stats">Di perangkat: %1$d file, %2$s GB</string>
+    <string name="backup_folder_stats_compare">Di perangkat: %1$d file, %2$s GB — Drive: %3$d / %4$d file</string>
+    <string name="backup_recent_title">Baru diunduh:</string>
+    <string name="backup_recent_empty">Belum ada file baru</string>
+    <string name="backup_folder_pending">Menyiapkan folder…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">Dekripsi pesan</string>
+    <string name="decrypt_only_hint">Unduhan selesai. Gunakan key dari ponsel lama Anda untuk mendekripsi pesan dan mengekspor HTML — tanpa mengunduh ulang.</string>
+    <string name="decrypt_only_start">Dekripsi pesan dengan key</string>
+    <string name="decrypt_only_need_key">Pilih file key terlebih dahulu atau dapatkan via root</string>
+    <string name="decrypt_only_running">Mendekripsi pesan…</string>
+    <string name="home_decrypt_only">Dekripsi pesan dengan key</string>
+    <string name="results_decrypt_only">Dekripsi pesan dengan key</string>
+    <string name="recovery_retry">Coba lagi</string>
+    <string name="recovery_error_title">Terjadi kesalahan</string>
+    <string name="share_zip_warning">Paket ini mungkin berisi data cadangan WhatsApp dan isi pesan. Bagikan hanya kepada orang atau aplikasi yang Anda percaya. File key tidak disertakan dalam paket.</string>
+
+    <string name="backup_select_title">Pilih cadangan Drive</string>
+    <string name="backup_select_hint">Jika Anda memiliki beberapa cadangan, pilih nomor telepon yang benar.</string>
+    <string name="import_backup_button">Impor folder cadangan</string>
+    <string name="import_backup_hint">Pilih folder cadangan yang sudah diunduh (Databases + Media) — tanpa perlu mengunduh ulang.</string>
+    <string name="import_backup_done">Diimpor: %1$d file</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Pemulihan Cadangan WhatsApp</string>
+    <string name="welcome_body">Unduh cadangan Google Drive Anda, dekripsi basis data pesan, dan lihat sebagai HTML — semuanya dalam satu aplikasi.</string>
+    <string name="welcome_step1">Masuk dengan akun Google Anda</string>
+    <string name="welcome_step2">Unduh cadangan Drive ke ponsel Anda</string>
+    <string name="welcome_step3">Jika Anda memiliki key, dekripsi dan ekspor pesan</string>
+    <string name="storage_warning">Diperlukan minimal 10 GB ruang kosong. Tersedia: %1$s GB</string>
+    <string name="storage_ok">Ruang kosong cukup: %1$s GB</string>
+    <string name="wifi_required">Unduhan hanya berfungsi melalui Wi‑Fi</string>
+    <string name="btn_start">Mulai</string>
+
+    <!-- Account -->
+    <string name="account_title">Akun Google</string>
+    <string name="account_hint">Pilih akun Google yang terhubung dengan cadangan WhatsApp Anda</string>
+    <string name="device_info_title">Info perangkat</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">Lanjutkan</string>
+    <string name="no_google_account">Tidak ada akun Google di perangkat ini. Tambahkan di Pengaturan.</string>
+    <string name="account_pick_label">Akun terpilih</string>
+    <string name="account_pick_button">Pilih akun Google</string>
+    <string name="account_pick_from_list">Pilih dari akun tersimpan (%1$d)</string>
+    <string name="account_not_selected">Belum ada akun yang dipilih</string>
+    <string name="account_selected">Akun terpilih: %1$s</string>
+    <string name="account_manual_label">Email (manual)</string>
+    <string name="account_manual_hint">Masukkan alamat Gmail yang terhubung dengan cadangan WhatsApp Anda.</string>
+    <string name="account_show_manual">Masukkan email secara manual</string>
+    <string name="account_invalid">Pilih atau masukkan email Google yang valid.</string>
+    <string name="account_help_pick_one">Beberapa akun ditemukan — pilih salah satu.</string>
+    <string name="account_picker_failed">Tidak dapat membuka pemilih akun: %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">Masuk Google</string>
+    <string name="auth_hint">Kata sandi Anda dimasukkan di halaman Google. Edosko WP tidak menyimpan kata sandi Anda.</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">Berhasil masuk</string>
+    <string name="auth_failed">Gagal masuk: %1$s</string>
+    <string name="auth_manual_token">oauth_token manual (lanjutan)</string>
+    <string name="auth_manual_hint">Tempel nilai cookie EmbeddedSetup</string>
+    <string name="auth_desktop_mode">Coba tampilan desktop</string>
+    <string name="auth_desktop_toggled">Mode browser diubah</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">Siapkan pemulihan</string>
+    <string name="prep_hint">Cadangan utama diunduh dari Google Drive. Folder Databases di ponsel Anda dipindai otomatis; jika key tersedia, pesan akan didekripsi.</string>
+    <string name="start_recovery">Mulai pemulihan</string>
+    <string name="key_status_none">Key: belum ada (root atau pilih file)</string>
+    <string name="key_status_ready">Key: siap</string>
+    <string name="key_status_imported">Key: dimuat dari file dan diverifikasi</string>
+    <string name="key_status_root">Key: diperoleh via root dan diverifikasi</string>
+    <string name="key_invalid">Key tidak valid: %1$s</string>
+    <string name="resume_hint">Unduhan parsial: %1$d / %2$d file — akan dilanjutkan</string>
+    <string name="privacy_note">Data diproses hanya di perangkat Anda; token disimpan secara terenkripsi.</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">Pemulihan sedang berjalan</string>
+    <string name="recovery_background_hint">Anda dapat meminimalkan aplikasi; progres muncul di notifikasi. Jangan paksa berhenti aplikasi — unduhan akan terhenti. Jika keluar, Anda dapat melanjutkan nanti.</string>
+    <string name="recovery_minimize">Minimalkan</string>
+    <string name="recovery_stop">Berhenti</string>
+    <string name="recovery_stop_confirm">Hentikan unduhan? File yang sudah diunduh tetap disimpan; Anda dapat melanjutkan nanti.</string>
+    <string name="recovery_stopped">Pemulihan dihentikan. Anda dapat melanjutkan dari layar persiapan.</string>
+    <string name="recovery_back_hint">Pemulihan berlanjut di latar belakang</string>
+    <string name="recovery_resume_view">Unduhan berlanjut di latar belakang — progres diperbarui di bawah</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">Daftar cadangan</string>
+    <string name="step_download">Unduh dari Drive</string>
+    <string name="step_local_db">Databases lokal</string>
+    <string name="step_root_key">File key</string>
+    <string name="step_decrypt">Dekripsi crypt14</string>
+    <string name="step_merge">Gabungan inkremental</string>
+    <string name="step_export">Buat ekspor</string>
+    <string name="status_pending">Menunggu</string>
+    <string name="status_running">Berjalan…</string>
+    <string name="status_done">Selesai</string>
+    <string name="status_skipped">Dilewati</string>
+    <string name="status_failed">Error</string>
+    <string name="import_key">Pilih file key</string>
+    <string name="pick_folder">Pilih folder secara manual</string>
+    <string name="folder_scanning">Mencari folder Databases…</string>
+    <string name="folder_auto_found">Ditemukan otomatis: %1$d file (%2$s)</string>
+    <string name="folder_not_found">Databases tidak ditemukan di ponsel — tidak masalah, cadangan Drive akan diunduh</string>
+    <string name="folder_manual_selected">Dipilih secara manual: %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">Selesai</string>
+    <string name="results_share">Bagikan paket</string>
+    <string name="results_open_html">Buka HTML</string>
+    <string name="key_missing_note">Dekripsi dilewati karena key tidak tersedia. Coba lagi setelah Anda memiliki key.</string>
+    <string name="results_download_still_running">Catatan: Unduhan pemulihan lain masih berjalan di latar belakang.</string>
+    <string name="results_summary_email">Email: %1$s</string>
+    <string name="results_summary_downloaded">Diunduh: %1$d file</string>
+    <string name="results_summary_size">Ukuran: %1$s GB</string>
+    <string name="results_summary_key">Key: %1$s</string>
+    <string name="results_summary_db">DB: %1$s</string>
+    <string name="results_summary_package">Paket: %1$s</string>
+    <string name="results_warnings_title">Peringatan:</string>
+    <string name="results_last_error">Error terakhir: %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">Mencari Databases…</string>
+    <string name="folder_selected">Folder terpilih: %1$s</string>
+    <string name="file_count">File ditemukan: %1$d</string>
+    <string name="zip_and_share">Buat zip dan bagikan</string>
+    <string name="try_root_key">Dapatkan key via root</string>
+    <string name="root_status_checking">Memeriksa root…</string>
+    <string name="root_status_available">Root: tersedia — key dapat dibaca dari /data/data/com.whatsapp/files/key</string>
+    <string name="root_status_unavailable">Root: tidak tersedia — gunakan Magisk/su atau pilih file key secara manual</string>
+    <string name="root_key_trying">Mendapatkan key via root… (Magisk mungkin meminta izin)</string>
+    <string name="root_key_from">Sumber key: %1$s</string>
+    <string name="root_key_fail_detail">Tidak dapat mendapatkan key: %1$s</string>
+    <string name="no_files">Tidak ada file ditemukan</string>
+    <string name="share_title">Paket pemulihan Edosko WP</string>
+    <string name="root_key_ok">Key ditemukan</string>
+    <string name="root_key_fail">Tidak dapat mendapatkan key (tanpa root)</string>
+    <string name="loading">Memproses…</string>
+    <string name="notification_channel">Unduhan cadangan</string>
+    <string name="notification_download">Edosko WP — Mengunduh %1$d%%</string>
+    <string name="notification_starting">Memulai…</string>
+    <string name="notification_files_progress">%1$d/%2$d file</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">Kesalahan tidak diketahui</string>
+    <string name="err_unknown_short">Tidak diketahui</string>
+    <string name="step_continue">Lanjutkan</string>
+    <string name="step_saved_backup">Cadangan tersimpan</string>
+    <string name="step_download_progress">Lanjutkan: %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d file (lengkap)</string>
+    <string name="step_files_count">%1$d file</string>
+    <string name="step_skipped_local">Dilewati (lokal)</string>
+    <string name="step_local_backup">Cadangan lokal</string>
+    <string name="step_files_local">%1$d/%2$d file (lokal)</string>
+    <string name="step_local_db_skipped">Tidak ditemukan di ponsel — cadangan Drive akan digunakan</string>
+    <string name="step_skipped">Dilewati</string>
+    <string name="step_merged">Digabung</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">Paket mentah (tanpa key)</string>
+    <string name="root_key_ready_selected">Siap (terpilih)</string>
+    <string name="root_key_from_root">Key root diperoleh</string>
+    <string name="err_no_master_token">Tidak ada master token</string>
+    <string name="err_no_backups">Tidak ada cadangan ditemukan</string>
+    <string name="err_insufficient_storage">Penyimpanan tidak cukup (min. 10 GB)</string>
+    <string name="err_no_backup_name">Tidak ada nama cadangan</string>
+    <string name="err_no_crypt_in_folder">Tidak ada file crypt14/crypt15 di folder cadangan</string>
+    <string name="err_key_required">Key diperlukan — pilih file key terlebih dahulu</string>
+    <string name="err_no_db_decrypted">Tidak ada basis data yang dapat didekripsi — key mungkin tidak cocok</string>
+    <string name="err_msgstore_not_found">msgstore.db tidak ditemukan</string>
+    <string name="err_key_not_found">Key tidak ditemukan</string>
+    <string name="err_session_not_found">Sesi tidak ditemukan</string>
+    <string name="err_no_drive_backup">Tidak ada cadangan Drive ditemukan</string>
+    <string name="err_folder_open_failed">Tidak dapat membuka folder</string>
+    <string name="err_wifi_lost">Wi‑Fi terputus — unduhan dihentikan</string>
+    <string name="progress_files_detail">%1$d/%2$d file — %3$s/%4$s GB</string>
+</resources>

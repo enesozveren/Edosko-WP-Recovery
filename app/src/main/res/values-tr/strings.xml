@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Edosko WP</string>
+
+    <!-- Language -->
+    <string name="home_settings_language">Dil</string>
+    <string name="language_system">Sistem dili</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="language_en">English</string>
+    <string name="language_es">Español</string>
+    <string name="language_pt_br">Português (Brasil)</string>
+    <string name="language_id">Bahasa Indonesia</string>
+    <string name="language_hi">हिन्दी</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_fr">Français</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_ar">العربية</string>
+
+    <!-- Home -->
+    <string name="home_title">Ana panel</string>
+    <string name="home_subtitle">WhatsApp Drive yedek kurtarma</string>
+    <string name="home_status_title">Durum</string>
+    <string name="home_status_email">Hesap: %1$s</string>
+    <string name="home_status_session">Google oturumu: %1$s</string>
+    <string name="home_status_key">Key: %1$s</string>
+    <string name="home_status_root">Root: %1$s</string>
+    <string name="home_status_storage">Boş alan: %1$d GB%2$s</string>
+    <string name="home_yes">var</string>
+    <string name="home_no">yok</string>
+    <string name="home_progress_title">İndirme</string>
+    <string name="home_progress_partial">Yarım kaldı: %1$d / %2$d dosya (%3$s / %4$s GB)</string>
+    <string name="home_progress_running">Kurtarma sürüyor — %1$d%%</string>
+    <string name="home_last_result_title">Kurtarılanlar</string>
+    <string name="home_last_result_summary">%1$s — %2$d dosya, %3$s GB — Key: %4$s</string>
+    <string name="home_last_result_hint">İndirme sürerken önceki kurtarmaya bakabilirsin; arka plandaki indirme devam eder.</string>
+    <string name="home_view_results">Kurtarılanları aç</string>
+    <string name="home_continue">Devam et</string>
+    <string name="home_open_recovery">Kurtarmaya dön</string>
+    <string name="home_new_recovery">Yeni kurtarma</string>
+    <string name="home_new_recovery_confirm">Yarım kalan indirme silinsin mi? İndirilen dosyalar diskte kalır ama ilerleme sıfırlanır.</string>
+    <string name="home_prepare">Key / hazırlık</string>
+    <string name="home_settings">Ayarlar</string>
+    <string name="home_settings_logout">Google oturumunu kapat</string>
+    <string name="home_settings_logout_confirm">Kayıtlı oturum silinsin mi?</string>
+    <string name="home_settings_reset">Kurtarma verisini sıfırla</string>
+    <string name="home_settings_reset_confirm">Yarım kalan ve kayıtlı sonuç bilgisi silinsin mi? İndirilen dosyalar silinmez.</string>
+    <string name="home_settings_about">Hakkında</string>
+    <string name="home_about_body">Edosko WP, WhatsApp Google Drive yedeğini indirir, key ile çözer ve export eder. Veriler yalnızca cihazında işlenir.</string>
+
+    <!-- Backup folder -->
+    <string name="backup_folder_title">İndirilen dosyalar</string>
+    <string name="backup_path_copy">Yolu kopyala (ADB dahil)</string>
+    <string name="backup_path_copied">Klasör yolu panoya kopyalandı</string>
+    <string name="backup_folder_stats">Diskte: %1$d dosya, %2$s GB</string>
+    <string name="backup_folder_stats_compare">Diskte: %1$d dosya, %2$s GB — Drive: %3$d / %4$d dosya</string>
+    <string name="backup_recent_title">Son indirilenler:</string>
+    <string name="backup_recent_empty">Henüz yeni dosya yok</string>
+    <string name="backup_folder_pending">Klasör hazırlanıyor…</string>
+
+    <!-- Decrypt-only -->
+    <string name="decrypt_only_title">Mesajları çöz</string>
+    <string name="decrypt_only_hint">İndirme tamam. Eski telefondan aldığın key ile mesajları çözüp HTML export edebilirsin — tekrar indirme yapılmaz.</string>
+    <string name="decrypt_only_start">Key ile mesajları çöz</string>
+    <string name="decrypt_only_need_key">Önce key dosyası seç veya root ile al</string>
+    <string name="decrypt_only_running">Mesajlar çözülüyor…</string>
+    <string name="home_decrypt_only">Key ile mesajları çöz</string>
+    <string name="results_decrypt_only">Key ile mesajları çöz</string>
+    <string name="recovery_retry">Tekrar dene</string>
+    <string name="recovery_error_title">Hata oluştu</string>
+    <string name="share_zip_warning">Bu paket WhatsApp yedek verisi ve mesaj içeriği barındırabilir. Yalnızca güvendiğin kişi/uygulama ile paylaş. Key dosyası pakete eklenmez.</string>
+
+    <string name="backup_select_title">Drive yedeği seç</string>
+    <string name="backup_select_hint">Birden fazla yedek varsa doğru telefon numarasını seç.</string>
+    <string name="import_backup_button">Yedek klasörü içe aktar</string>
+    <string name="import_backup_hint">İndirilmiş yedek klasörünü (Databases + Media) seç — tekrar indirme gerekmez.</string>
+    <string name="import_backup_done">İçe aktarıldı: %1$d dosya</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">WhatsApp Yedek Kurtarma</string>
+    <string name="welcome_body">Google Drive yedeğini indir, mesaj veritabanını çöz ve HTML olarak görüntüle — tek uygulama.</string>
+    <string name="welcome_step1">Google hesabınla oturum aç</string>
+    <string name="welcome_step2">Drive yedeğini telefona indir</string>
+    <string name="welcome_step3">Key varsa mesajları çözüp export et</string>
+    <string name="storage_warning">En az 10 GB boş alan gerekli. Mevcut: %1$s GB</string>
+    <string name="storage_ok">Boş alan yeterli: %1$s GB</string>
+    <string name="wifi_required">İndirme yalnızca Wi‑Fi ile yapılır</string>
+    <string name="btn_start">Başla</string>
+
+    <!-- Account -->
+    <string name="account_title">Google hesabı</string>
+    <string name="account_hint">WhatsApp yedeğinin bağlı olduğu Google hesabını seç</string>
+    <string name="device_info_title">Cihaz bilgileri</string>
+    <string name="android_id_label">Android ID</string>
+    <string name="btn_continue">Devam</string>
+    <string name="no_google_account">Cihazda Google hesabı bulunamadı. Ayarlardan hesap ekle.</string>
+    <string name="account_pick_label">Seçili hesap</string>
+    <string name="account_pick_button">Google hesabı seç</string>
+    <string name="account_pick_from_list">Kayıtlı hesaplardan seç (%1$d)</string>
+    <string name="account_not_selected">Henüz hesap seçilmedi</string>
+    <string name="account_selected">Seçilen hesap: %1$s</string>
+    <string name="account_manual_label">E-posta (manuel)</string>
+    <string name="account_manual_hint">WhatsApp yedeğinin bağlı olduğu Gmail adresini yaz.</string>
+    <string name="account_show_manual">E-postayı elle gir</string>
+    <string name="account_invalid">Geçerli bir Google e-postası seç veya yaz.</string>
+    <string name="account_help_pick_one">Birden fazla hesap bulundu — birini seç.</string>
+    <string name="account_picker_failed">Hesap seçici açılamadı: %1$s</string>
+
+    <!-- Google Auth -->
+    <string name="auth_title">Google girişi</string>
+    <string name="auth_hint">Şifren Google sayfasına girilir. Edosko WP şifreni saklamaz.</string>
+    <string name="auth_url_bar">accounts.google.com</string>
+    <string name="auth_success">Oturum açıldı</string>
+    <string name="auth_failed">Giriş başarısız: %1$s</string>
+    <string name="auth_manual_token">Manuel oauth_token (gelişmiş)</string>
+    <string name="auth_manual_hint">EmbeddedSetup cookie değerini yapıştır</string>
+    <string name="auth_desktop_mode">Masaüstü görünümü dene</string>
+    <string name="auth_desktop_toggled">Tarayıcı modu değiştirildi</string>
+
+    <!-- Prepare -->
+    <string name="prep_title">Kurtarmaya hazırlık</string>
+    <string name="prep_hint">Ana yedek Google Drive\'dan indirilir. Telefondaki Databases klasörü otomatik aranır; key varsa mesajlar çözülür.</string>
+    <string name="start_recovery">Kurtarmayı başlat</string>
+    <string name="key_status_none">Key: henüz yok (root veya dosya seç)</string>
+    <string name="key_status_ready">Key: hazır</string>
+    <string name="key_status_imported">Key: dosyadan yüklendi ve doğrulandı</string>
+    <string name="key_status_root">Key: root ile alındı ve doğrulandı</string>
+    <string name="key_invalid">Geçersiz key: %1$s</string>
+    <string name="resume_hint">Yarım kalan indirme: %1$d / %2$d dosya — devam edilecek</string>
+    <string name="privacy_note">Veriler yalnızca cihazında işlenir; token şifreli saklanır.</string>
+
+    <!-- Recovery -->
+    <string name="recovery_title">Kurtarma devam ediyor</string>
+    <string name="recovery_background_hint">Alta alabilirsin; bildirimde ilerleme gösterilir. Uygulamayı zorla kapatma — indirme durur. Yarıda bırakırsan kaldığı yerden devam eder.</string>
+    <string name="recovery_minimize">Alta al</string>
+    <string name="recovery_stop">Durdur</string>
+    <string name="recovery_stop_confirm">İndirme durdurulsun mu? İndirilen dosyalar saklanır; sonra devam edebilirsin.</string>
+    <string name="recovery_stopped">Kurtarma durduruldu. Hazırlık ekranından devam edebilirsin.</string>
+    <string name="recovery_back_hint">Kurtarma arka planda devam eder</string>
+    <string name="recovery_resume_view">İndirme arka planda devam ediyor — ilerleme aşağıda güncellenir</string>
+    <string name="step_master_token">Master token</string>
+    <string name="step_list_backups">Yedek listele</string>
+    <string name="step_download">Drive indir</string>
+    <string name="step_local_db">Yerel Databases</string>
+    <string name="step_root_key">Key dosyası</string>
+    <string name="step_decrypt">crypt14 çöz</string>
+    <string name="step_merge">Incremental birleştir</string>
+    <string name="step_export">Export oluştur</string>
+    <string name="status_pending">Bekliyor</string>
+    <string name="status_running">Çalışıyor…</string>
+    <string name="status_done">Tamam</string>
+    <string name="status_skipped">Atlandı</string>
+    <string name="status_failed">Hata</string>
+    <string name="import_key">Key dosyası seç</string>
+    <string name="pick_folder">Manuel klasör seç</string>
+    <string name="folder_scanning">Databases klasörü aranıyor…</string>
+    <string name="folder_auto_found">Otomatik bulundu: %1$d dosya (%2$s)</string>
+    <string name="folder_not_found">Telefonda Databases bulunamadı — sorun değil, Drive yedeği indirilecek</string>
+    <string name="folder_manual_selected">Manuel seçildi: %1$s</string>
+
+    <!-- Results -->
+    <string name="results_title">Tamamlandı</string>
+    <string name="results_share">Paketi paylaş</string>
+    <string name="results_open_html">HTML aç</string>
+    <string name="key_missing_note">Key olmadığı için decrypt atlandı. Key gelince tekrar dene.</string>
+    <string name="results_download_still_running">Not: Başka bir kurtarma indirmesi arka planda devam ediyor.</string>
+    <string name="results_summary_email">E-posta: %1$s</string>
+    <string name="results_summary_downloaded">İndirilen: %1$d dosya</string>
+    <string name="results_summary_size">Boyut: %1$s GB</string>
+    <string name="results_summary_key">Key: %1$s</string>
+    <string name="results_summary_db">DB: %1$s</string>
+    <string name="results_summary_package">Paket: %1$s</string>
+    <string name="results_warnings_title">Uyarılar:</string>
+    <string name="results_last_error">Son hata: %1$s</string>
+
+    <!-- Legacy / shared -->
+    <string name="folder_not_selected">Databases aranıyor…</string>
+    <string name="folder_selected">Seçilen klasör: %1$s</string>
+    <string name="file_count">Bulunan dosya: %1$d</string>
+    <string name="zip_and_share">Zip oluştur ve paylaş</string>
+    <string name="try_root_key">Root ile key al</string>
+    <string name="root_status_checking">Root kontrol ediliyor…</string>
+    <string name="root_status_available">Root: mevcut — key /data/data/com.whatsapp/files/key konumundan okunabilir</string>
+    <string name="root_status_unavailable">Root: yok — Magisk/su veya key dosyasını manuel seç</string>
+    <string name="root_key_trying">Root ile key alınıyor… (Magisk izni isteyebilir)</string>
+    <string name="root_key_from">Key kaynağı: %1$s</string>
+    <string name="root_key_fail_detail">Key alınamadı: %1$s</string>
+    <string name="no_files">Dosya bulunamadı</string>
+    <string name="share_title">Edosko WP kurtarma paketi</string>
+    <string name="root_key_ok">Key bulundu</string>
+    <string name="root_key_fail">Key alınamadı (root yok)</string>
+    <string name="loading">İşleniyor…</string>
+    <string name="notification_channel">Yedek indirme</string>
+    <string name="notification_download">Edosko WP — İndiriliyor %1$d%%</string>
+    <string name="notification_starting">Başlatılıyor…</string>
+    <string name="notification_files_progress">%1$d/%2$d dosya</string>
+
+    <!-- Runtime messages -->
+    <string name="err_unknown">Bilinmeyen hata</string>
+    <string name="err_unknown_short">Bilinmeyen</string>
+    <string name="step_continue">Devam</string>
+    <string name="step_saved_backup">Kayıtlı yedek</string>
+    <string name="step_download_progress">Devam: %1$d/%2$d</string>
+    <string name="step_files_complete">%1$d dosya (tamamlandı)</string>
+    <string name="step_files_count">%1$d dosya</string>
+    <string name="step_skipped_local">Atlandı (yerel)</string>
+    <string name="step_local_backup">Yerel yedek</string>
+    <string name="step_files_local">%1$d/%2$d dosya (yerel)</string>
+    <string name="step_local_db_skipped">Telefonda bulunamadı — Drive yedeği kullanılacak</string>
+    <string name="step_skipped">Atlandı</string>
+    <string name="step_merged">Birleştirildi</string>
+    <string name="step_html_zip">HTML + zip</string>
+    <string name="step_raw_package">Ham paket (key yok)</string>
+    <string name="root_key_ready_selected">Hazır (seçildi)</string>
+    <string name="root_key_from_root">Root key alındı</string>
+    <string name="err_no_master_token">Master token yok</string>
+    <string name="err_no_backups">Yedek bulunamadı</string>
+    <string name="err_insufficient_storage">Yetersiz depolama (min 10 GB)</string>
+    <string name="err_no_backup_name">Yedek adı yok</string>
+    <string name="err_no_crypt_in_folder">Yedek klasöründe crypt14/crypt15 dosyası yok</string>
+    <string name="err_key_required">Key gerekli — önce key dosyası seç</string>
+    <string name="err_no_db_decrypted">Veritabanı çözülemedi — key eşleşmiyor olabilir</string>
+    <string name="err_msgstore_not_found">msgstore.db bulunamadı</string>
+    <string name="err_key_not_found">Key bulunamadı</string>
+    <string name="err_session_not_found">Oturum bulunamadı</string>
+    <string name="err_no_drive_backup">Drive yedeği bulunamadı</string>
+    <string name="err_folder_open_failed">Klasör açılamadı</string>
+    <string name="err_wifi_lost">Wi‑Fi bağlantısı kesildi — indirme durdu</string>
+    <string name="progress_files_detail">%1$d/%2$d dosya — %3$s/%4$s GB</string>
+</resources>

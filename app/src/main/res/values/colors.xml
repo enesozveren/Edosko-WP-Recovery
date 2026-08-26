@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#128C7E</color>
+    <color name="purple_700">#075E54</color>
+    <color name="launcher_bg">#075E54</color>
+    <color name="teal_200">#25D366</color>
+    <color name="black">#FF212121</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_screen">#E8EDEA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#1B1B1B</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="text_hint">#757575</color>
+</resources>

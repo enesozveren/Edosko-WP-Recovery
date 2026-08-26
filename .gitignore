@@ -1,0 +1,32 @@
+# Android / Gradle
+*.iml
+.gradle/
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Yerel yapilandirma (asla commit etme)
+local.properties
+keystore.properties
+*.keystore
+*.jks
+
+# IDE
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Bu repoya ozel: projeye gomulu SDK/JDK (cok buyuk, GitHub'a gitmemeli)
+android-sdk/
+.jdk/
+
+# Gecici / log
+*.log
+*.hprof
